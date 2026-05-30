@@ -1,0 +1,28 @@
+.home {
+  display: grid;
+  grid-template-columns: auto auto;
+  gap: 30px;
+  justify-items: center;
+  padding: 40px 5%;
+  background-color: #f9f9f9;
+}
+.home a {
+  text-decoration: none;
+}
+
+p ,h1{
+text-align: center;
+  
+  font-weight: bold;
+  font-size: 30px;
+}
+.product{
+    font-weight: bold;
+    font-size: large;
+    margin: 20px;
+    padding: 30px;
+       display: grid;
+    grid-template-columns: auto auto auto ;
+     gap: 30px;
+    justify-content: space-between;
+}

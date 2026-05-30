@@ -1,0 +1,38 @@
+
+.navbar{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  justify-content: space-between; 
+  padding: 15px 40px;
+  border: solid black 2px;
+  background-color: rgba(13, 61, 169, 1);
+
+}
+.logo{
+  display: flex;
+  align-items: center;
+}
+
+.logo img{
+  height: 50px; 
+  width: auto;
+  object-fit: contain;
+  border-radius: 8px; 
+}
+
+.logo h1{
+  font-size: 30px;
+  font-weight: bold;
+  margin: 0;
+  margin-left: 12px; 
+  color: white;
+}
+.nav-container a{
+padding: 20px;
+text-decoration: none;
+color: white;
+}
+.nav-container a:hover{
+    color: black;
+}
